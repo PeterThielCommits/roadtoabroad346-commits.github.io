@@ -1,4 +1,4 @@
-/* build 85b6c1e3335b7108 */
+/* build c45e5615b2385cdb */
 /* Only build-generated public assets. API/private navigation never enter caches. */
 const PREFIX='qoldau-public-shell-';
 let shellCache;
